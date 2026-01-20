@@ -1,0 +1,11 @@
+# 临时文件
+*.tmp
+*.log
+logs/
+
+# 编译文件
+build/
+devel/
+*.o
+*.so
+*.a
